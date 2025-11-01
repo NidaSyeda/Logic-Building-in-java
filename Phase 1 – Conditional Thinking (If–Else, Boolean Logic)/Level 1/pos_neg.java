@@ -1,7 +1,7 @@
 
 import java.util.Scanner;
 
-// 1. Take a number and print whether it’s positive, negative, or zero. 
+// 1. Take a number and print whether it’s positive, negative, or zero. 9999999 
 
 public class pos_neg{
     public static void main(String[] args) {
